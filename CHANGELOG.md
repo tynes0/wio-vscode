@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.5
+
+- Align package metadata with Wio's native VM adapter cache and private build cohorts.
+- No editor behavior changes; project commands continue through the manifest-aware CLI.
+
 ## 0.20.4
 
 - Align package metadata with Wio native dependency records; compatibility remains 0.20.x.
