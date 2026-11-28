@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.6
+
+- Align package metadata with Wio native VM warm-build/source-cache improvements.
+- No editor behavior changes; existing manifest-aware commands use the updated CLI.
+
 ## 0.20.5
 
 - Align package metadata with Wio's native VM adapter cache and private build cohorts.
