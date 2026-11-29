@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.7
+
+- Align package metadata with Wio's standard-covered VM shared/static build path.
+- No editor behavior changes; manifest-aware commands continue through the CLI.
+
 ## 0.20.6
 
 - Align package metadata with Wio native VM warm-build/source-cache improvements.
