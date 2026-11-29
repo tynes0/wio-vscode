@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.8
+
+- Align package metadata with Wio's application delta, component-copy and f32 parity fixes.
+- No editor behavior changes; rebuild VM applications with the updated compiler.
+
 ## 0.20.7
 
 - Align package metadata with Wio's standard-covered VM shared/static build path.
