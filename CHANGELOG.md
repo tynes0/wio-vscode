@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.10
+
+- Align package metadata with Wio's bounded native warm-build preparation pass.
+- No editor behavior changes; installed compiler commands retain their existing interface.
+
 ## 0.20.9
 
 - Align package metadata with Wio's custom-native VM shared/static adapter cache and private-cohort build path.
