@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.9
+
+- Align package metadata with Wio's custom-native VM shared/static adapter cache and private-cohort build path.
+- No editor behavior changes; manifest-aware commands use the installed compiler and runtime package.
+
 ## 0.20.8
 
 - Align package metadata with Wio's application delta, component-copy and f32 parity fixes.
