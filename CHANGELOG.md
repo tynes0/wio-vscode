@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.14
+
+- Align package metadata with Wio's array Get Some/None VM fix.
+- No editor behavior, syntax or CLI command changes.
+
 ## 0.20.13
 
 - Align the extension package with Wio's Owned resource/default-callable VM initialization fix.
