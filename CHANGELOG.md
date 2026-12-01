@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.13
+
+- Align the extension package with Wio's Owned resource/default-callable VM initialization fix.
+- No editor behavior, syntax or CLI command changes.
+
 ## 0.20.12
 
 - Align the extension package with Wio's native/VM finite numeric fit parity fix.
