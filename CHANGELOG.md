@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.11
+
+- Align package metadata with Wio's maintainer impact-based test selection and evidence pass.
+- No editor behavior or CLI command changes.
+
 ## 0.20.10
 
 - Align package metadata with Wio's bounded native warm-build preparation pass.
