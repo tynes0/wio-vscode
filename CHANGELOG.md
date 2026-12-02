@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.16
+
+- Align package metadata with Wio's nullable-flow and object field-place fixes.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.15
 
 - Align package metadata with Wio's concrete tuple/VM lifetime and release-tool patch.
