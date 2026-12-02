@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.17
+
+- Align package metadata with Wio's classified GNU library-search warm-build patch.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.16
 
 - Align package metadata with Wio's nullable-flow and object field-place fixes.
