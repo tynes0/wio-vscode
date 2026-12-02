@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.15
+
+- Align package metadata with Wio's concrete tuple/VM lifetime and release-tool patch.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.14
 
 - Align package metadata with Wio's array Get Some/None VM fix.
