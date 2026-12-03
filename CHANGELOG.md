@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.20
+
+- Align package metadata with Wio's VM Task.Block and recoverable cancellation fixes.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.19
 
 - Align package metadata with Wio's known local-borrow callable escape diagnostics.
