@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.22
+
+- Align package metadata with Wio's VM behavioral attribute pipeline and async cleanup fixes.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.21
 
 - Align package metadata with Wio's array pattern projection, generic binding and cleanup fixes.
