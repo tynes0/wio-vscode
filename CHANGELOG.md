@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.24
+
+- Align with the combined Wio callable/Task and native module lifecycle release.
+- Core 0.20.23 was withheld; its compiler fixes are included in 0.20.24.
+- No editor behavior changes. Package checks and 33 unit tests passed; 9 opt-in integration tests were not run in this metadata-only pass.
+
 ## 0.20.23
 
 - Align package metadata with Wio's bound-method callable and VM Task member parity fixes.
