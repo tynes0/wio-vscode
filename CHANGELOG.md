@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.23
+
+- Align package metadata with Wio's bound-method callable and VM Task member parity fixes.
+- No editor syntax, analysis routing or command invocation behavior changes.
+
 ## 0.20.22
 
 - Align package metadata with Wio's VM behavioral attribute pipeline and async cleanup fixes.
