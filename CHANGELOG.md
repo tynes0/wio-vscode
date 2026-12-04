@@ -4,6 +4,7 @@
 
 - Align package metadata with Wio's bound-method callable and VM Task member parity fixes.
 - No editor syntax, analysis routing or command invocation behavior changes.
+- Qualification: package checks and 33 unit tests; the 9 opt-in integration cases are separate from this metadata-only gate.
 
 ## 0.20.22
 
