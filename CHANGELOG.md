@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.25
+
+- Align with Wio's reusable syntax/semantic frontend and shared CLI analysis API.
+- This is package alignment, not a new language server or debugger implementation.
+- Package checks and 33 unit tests passed; 9 opt-in integration cases remain separate.
+
 ## 0.20.24
 
 - Align with the combined Wio callable/Task and native module lifecycle release.
