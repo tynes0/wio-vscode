@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.27
+
+- Align package metadata with Wio's build cancellation, publication and Windows path safety fixes.
+- No editor behavior, language-server or debugger feature changes.
+- Package checks and 33 unit tests passed; 9 opt-in integration cases remain separate.
+
 ## 0.20.26
 
 - Align package metadata with Wio's independent IR/backend stages and explicit native compiler driver.
