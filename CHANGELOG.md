@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.31
+
+- Align product metadata with Wio's direct local source-package release.
+- Existing project/file commands use the compiler-owned package context; the
+  extension does not introduce a competing import resolver.
+- No new language-service, debugger or manifest-completion feature is claimed.
+
 ## 0.20.30
 
 - Align package and compatibility metadata with Wio 0.20.30 closure fixes.
