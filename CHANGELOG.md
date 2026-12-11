@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.30
+
+- Align package and compatibility metadata with Wio 0.20.30 closure fixes.
+- No new editor behavior, language service or debugger feature is claimed.
+- Compiler/runtime fixes and platform qualification belong to the core release;
+  this companion package keeps the supported product versions aligned.
+
 ## 0.20.27
 
 - Align package metadata with Wio's build cancellation, publication and Windows path safety fixes.
