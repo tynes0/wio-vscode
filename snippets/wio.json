@@ -1,12 +1,12 @@
 {
   "Entry Function": {
     "prefix": "entry",
-    "body": ["fn Entry(args: string[]) -> i32 {", "    ${1:std::console::PrintLine(\"Hello from Wio.\");}", "    return ${2:0};", "}"],
+    "body": ["use Std::Console;", "", "fn Entry(args: string[]) -> i32 {", "    ${1:Std::Console::PrintLine!(\"Hello from Wio.\");}", "    return ${2:0};", "}"],
     "description": "Create a synchronous Wio entry point."
   },
   "Async Entry Function": {
     "prefix": "async-entry",
-    "body": ["async fn Entry(args: string[]) -> i32 {", "    ${1:await std::async::Yield();}", "    return ${2:0};", "}"],
+    "body": ["async fn Entry(args: string[]) -> i32 {", "    ${1:await Std::Async::Yield();}", "    return ${2:0};", "}"],
     "description": "Create an asynchronous Wio entry point."
   },
   "Application": {
@@ -102,16 +102,16 @@
   "Result Match": {
     "prefix": "match-result",
     "body": ["match (${1:result}) {", "    Ok(${2:value}): { ${3} }", "    Err(${4:message}): { ${5} }", "}"],
-    "description": "Match a std::Result value."
+    "description": "Match a Std::Result value."
   },
   "Option Match": {
     "prefix": "match-option",
     "body": ["match (${1:option}) {", "    Some(${2:value}): { ${3} }", "    None: { ${4} }", "}"],
-    "description": "Match a std::Option value."
+    "description": "Match a Std::Option value."
   },
   "Async Task": {
     "prefix": "async-task",
-    "body": ["let ${1:task}: coroutine<${2:string}> = std::async::RunBlocking<${2:string}>(() -> ${2:string} {", "    ${3}", "});", "let ${4:value}: ${2:string} = await ${1:task};"],
+    "body": ["let ${1:task}: coroutine<${2:string}> = Std::Async::RunBlocking<${2:string}>(() -> ${2:string} {", "    ${3}", "});", "let ${4:value}: ${2:string} = await ${1:task};"],
     "description": "Start blocking work and await its coroutine."
   },
   "Structured Async Scope": {
@@ -121,7 +121,7 @@
   },
   "Cancellation-aware File Read": {
     "prefix": "async-cancellable-read",
-    "body": ["async fn ${1:Read}(path: string, token: std::async::CancellationToken) -> std::Result<string> {", "    return await std::fs::ReadTextAsync(path, token);", "}"],
+    "body": ["async fn ${1:Read}(path: string, token: Std::Async::CancellationToken) -> Std::Result<string> {", "    return await Std::FileSystem::ReadTextAsync(path, token);", "}"],
     "description": "Read a file asynchronously with explicit cooperative cancellation."
   },
   "For In": {
