@@ -34,7 +34,7 @@ test("aligns package and release metadata with Wio 0.20", () => {
   const lock = readJson("package-lock.json");
   const release = readJson("release-manifest.json");
 
-  assert.equal(packageJson.version, "0.21.0");
+  assert.equal(packageJson.version, "0.21.1");
   assert.equal(lock.version, packageJson.version);
   assert.equal(lock.packages[""].version, packageJson.version);
   assert.equal(release.version, packageJson.version);
@@ -72,6 +72,15 @@ test("preserves the current language and canonical Std baseline", () => {
   assert.ok(Object.hasOwn(ATTRIBUTES, "Main"));
   assert.ok(Object.hasOwn(ATTRIBUTES, "Worker"));
   assert.match(snippets["Cancellation-aware File Read"].body.join("\n"), /ReadTextAsync\(path, token\)/);
+});
+
+test("documents structured Result errors rather than message-only failures", () => {
+  assert.match(BUILTINS["Std::Result<T>"], /structured ResultError/);
+  assert.match(BUILTINS["Std::ResultCode"], /standard/);
+  assert.match(BUILTINS["Std::ResultError"], /WithContext/);
+  const snippets = readJson("snippets/wio.json");
+  assert.match(snippets["Portable Result Error"].body.join("\n"), /Std::ResultCode/);
+  assert.match(snippets["Result Match"].body.join("\n"), /Err\(\$\{4:error\}\)/);
 });
 
 test("highlights byte and Unicode interpolated strings independently", () => {

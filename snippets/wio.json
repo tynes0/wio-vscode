@@ -101,8 +101,13 @@
   },
   "Result Match": {
     "prefix": "match-result",
-    "body": ["match (${1:result}) {", "    Ok(${2:value}): { ${3} }", "    Err(${4:message}): { ${5} }", "}"],
-    "description": "Match a Std::Result value."
+    "body": ["match (${1:result}) {", "    Ok(${2:value}): { ${3} }", "    Err(${4:error}): { ${5} }", "}"],
+    "description": "Match a Std::Result value; Err carries a ResultError record."
+  },
+  "Portable Result Error": {
+    "prefix": "result-error",
+    "body": ["Std::MakeResultError(Std::ResultCode::${1|InvalidArgument,OutOfRange,NotFound,InvalidEncoding,ParseFailure,Timeout,Cancelled,Unsupported,InvalidState|}, \"${2:message}\")"],
+    "description": "Construct a portable structured error. Requires use Std::Result."
   },
   "Option Match": {
     "prefix": "match-option",
