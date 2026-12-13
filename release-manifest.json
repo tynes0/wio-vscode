@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "product": "wio-vscode",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "compatibleWio": "0.21.x",
   "channel": "stable"
 }

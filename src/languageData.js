@@ -18,9 +18,12 @@ const TYPES = [
 
 const BUILTINS = {
   "Std::Option<T>": "Optional value. Match with Some(value) and None.",
-  "Std::Result<T>": "Fallible result. Match with Ok(value) and Err(message).",
+  "Std::Result<T>": "Fallible result. Ok carries T; Err carries a structured ResultError. Ordinary calls preserve Result, ! unwraps or panics, and ? propagates without flattening nested Results.",
+  "Std::ResultError": "Structured domain/code/nativeCode/message error. Is(code) checks the standard domain; WithContext returns a copy preserving machine identity.",
+  "Std::ResultCode": "Portable failure codes 1-17 in ResultDomain::standard (6); existing domain-specific codes retain their meanings.",
+  "Std::ResultDomain": "Machine error domain. Compare domain and code together, never translated message text.",
   "Std::ResultUnit": "Unit payload used by operations without a value.",
-  "Std::UnitResult": "Alias for Std::Result<Std::ResultUnit>.",
+  "Std::UnitResult": "Exact alias for Std::Result<Std::ResultUnit>. Construct with OkUnit/ErrUnit; ordinary, ! and ? call semantics are unchanged.",
   "T[]": "Growable contiguous array.",
   "Std::Vector2": "Two-component numeric value.",
   "Std::Vector3": "Three-component numeric value.",
