@@ -17,23 +17,27 @@ const TYPES = [
 ];
 
 const BUILTINS = {
-  "std::Option<T>": "Optional value. Match with Some(value) and None.",
-  "std::Result<T>": "Fallible result. Match with Ok(value) and Err(message).",
-  "std::ResultUnit": "Successful unit result alias used by operations without a value.",
-  "std::Vector<T>": "Growable contiguous collection.",
-  "std::Span<T>": "Non-owning contiguous view.",
-  "std::Queue<T>": "FIFO collection.",
-  "std::Set<T>": "Ordered unique-value collection.",
-  "std::UnorderedSet<T>": "Hash-backed unique-value collection.",
-  "std::Tuple": "Fixed-size heterogeneous values.",
-  "std::json::Value": "JSON value with exact numeric tokens, checked integer accessors, parse, inspection, and writing support.",
-  "std::serialization::Codec<TValue, TWire>": "Typed checked encoder/decoder pair for composing serialization boundaries.",
-  "std::unicode::NormalizationForm": "Unicode 17 NFC, NFD, NFKC, or NFKD normalization form.",
-  "std::regex::Match": "Bounded regex match record with byte offsets and captures.",
-  "std::async::Task<T>": "Asynchronous result that can be polled or awaited.",
-  "std::async::CancellationSource": "Cooperative cancellation source and token owner.",
-  "std::async::CancellationToken": "Copyable cooperative cancellation signal accepted by async I/O.",
-  "std::time::Instant": "Monotonic time point for duration measurement."
+  "Std::Option<T>": "Optional value. Match with Some(value) and None.",
+  "Std::Result<T>": "Fallible result. Match with Ok(value) and Err(message).",
+  "Std::ResultUnit": "Unit payload used by operations without a value.",
+  "Std::UnitResult": "Alias for Std::Result<Std::ResultUnit>.",
+  "T[]": "Growable contiguous array.",
+  "Std::Vector2": "Two-component numeric value.",
+  "Std::Vector3": "Three-component numeric value.",
+  "Std::Vector4": "Four-component numeric value.",
+  "Std::Span": "Non-generic range descriptor used with borrowed arrays.",
+  "Std::Queue<T>": "FIFO collection.",
+  "Std::Set<T>": "Ordered unique-value collection.",
+  "Std::UnorderedSet<T>": "Hash-backed unique-value collection.",
+  "Std::Tuple": "Fixed-size heterogeneous values.",
+  "Std::JsonValue": "JSON value with exact numeric tokens, checked integer accessors, parse, inspection, and writing support.",
+  "Std::Codec<TValue, TWire>": "Typed checked encoder/decoder pair for composing serialization boundaries.",
+  "Std::Unicode::NormalizationForm": "Unicode 17 NFC, NFD, NFKC, or NFKD normalization form.",
+  "Std::RegexMatch": "Bounded regex match record with byte offsets and captures.",
+  "Std::Task<T>": "Asynchronous result that can be polled or awaited.",
+  "Std::CancellationSource": "Cooperative cancellation source and token owner.",
+  "Std::Async::CancellationToken": "Copyable cooperative cancellation signal accepted by async I/O.",
+  "Std::Time::Instant": "Monotonic time point for duration measurement."
 };
 
 const ATTRIBUTES = {

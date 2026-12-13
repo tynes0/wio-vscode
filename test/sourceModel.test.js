@@ -16,7 +16,7 @@ test("indexes v0.11 applications, systems, attributes, and async methods", () =>
   const source = `
 attribute persisted(key: string) for field retain;
 system Loader {
-    async fn Scan(path: string) -> std::Result<string> { return std::Ok<string>(path); }
+    async fn Scan(path: string) -> Std::Result<string> { return Std::Ok<string>(path); }
 }
 application Desk {
     on update { }
@@ -30,14 +30,14 @@ application Desk {
   assert.equal(scan.async, true);
   assert.equal(scan.parent, "Loader");
   assert.equal(scan.parameters[0].type, "string");
-  assert.equal(scan.returnType, "std::Result<string>");
+  assert.equal(scan.returnType, "Std::Result<string>");
 });
 
 test("splits generic parameter lists at top level", () => {
-  assert.deepEqual(splitTopLevel("left: std::Result<string>, items: std::Vector<i32>"), ["left: std::Result<string>", "items: std::Vector<i32>"]);
+  assert.deepEqual(splitTopLevel("left: Std::Result<string>, items: Std::Vector<i32>"), ["left: Std::Result<string>", "items: Std::Vector<i32>"]);
   assert.equal(parseParameters("value: ref Thing")[0].type, "ref Thing");
 });
 
 test("finds identifiers at offsets", () => {
-  assert.deepEqual(wordAt("std::async::Run", 13), { text: "Run", start: 12, end: 15 });
+  assert.deepEqual(wordAt("Std::Async::Run", 13), { text: "Run", start: 12, end: 15 });
 });
