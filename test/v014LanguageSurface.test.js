@@ -52,6 +52,11 @@ test("preserves the current language and canonical Std baseline", () => {
   assert.ok(Object.hasOwn(BUILTINS, "Std::Async::CancellationToken"));
 
   const snippets = readJson("snippets/wio.json");
+  for (const snippet of Object.values(snippets)) {
+    assert.doesNotMatch(snippet.body.join("\n"), /\bstd::(?:Result|Option|async|console|fs|traits)/);
+  }
+  assert.ok(Object.hasOwn(BUILTINS, "Std::Span"));
+  assert.ok(!Object.hasOwn(BUILTINS, "Std::Span<T>"));
   assert.match(snippets["Typed Attribute"].body.join("\n"), /retain/);
   assert.ok(snippets["Textual Const Generic"].body.join("\n").includes("const ${2:Name}: ${3:string}"));
   assert.match(snippets["Fixed Array Inferred Extent"].body.join("\n"), /; _\]/);

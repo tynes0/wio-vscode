@@ -41,7 +41,7 @@
   },
   "Async Function": {
     "prefix": "async-fn",
-    "body": ["async fn ${1:Load}(${2}) -> ${3:std::Result<string>} {", "    ${4}", "}"],
+    "body": ["async fn ${1:Load}(${2}) -> ${3:Std::Result<string>} {", "    ${4}", "}"],
     "description": "Create a Wio async function."
   },
   "Object": {
